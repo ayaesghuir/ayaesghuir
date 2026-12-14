@@ -1,53 +1,47 @@
-
-<h1 align="center">Hi 👋, I'm Aya Sghir</h1>
-<h3 align="center">Full Stack Developer | Software Development Student</h3>
+<h1 align="center">Salut, je suis Aya Esseghir 👋</h1>
+<p align="center"><b>Développeuse Full-Stack Web & Mobile · Fondatrice de Novael</b><br>
+Étudiante en Licence DSI à l'ISET Tozeur · <b>À la recherche d'un stage PFE 2027</b></p>
 
 <p align="center">
-  Building modern web and mobile applications with clean, practical solutions.
+  <a href="mailto:aya.essghuir@gmail.com"><img src="https://img.shields.io/badge/Email-aya.essghuir%40gmail.com-D14836?style=flat&logo=gmail&logoColor=white"></a>
+  <img src="https://img.shields.io/badge/Localisation-Djerba%2C%20Tunisie-0A66C2?style=flat">
 </p>
 
 ---
 
-### 👩‍💻 About Me
+### 👩‍💻 À propos
 
-- 🎓 Software Development student at ISET Tozeur, Tunisia.
-- 💻 Interested in Full Stack Web and Mobile Development.
-- 🚀 Building projects using React, TypeScript, Node.js, Flutter and Firebase.
-- 🌱 Continuously learning and improving my software development skills.
-- 🎯 My goal is to build useful, reliable and user-friendly applications.
+- 🎓 Licence en Technologies de l'Informatique, parcours DSI, ISET Tozeur (2024 – 2027).
+- 💼 Fondatrice de **Novael** (depuis 01/2026) : sites web, applications Flutter et logiciels desktop livrés à de vrais clients.
+- 🏢 2 stages au **Cyberparc Djerba** (2025, 2026) sur le site intranet, dont un avec **Innoweb** (React, TypeScript, Node.js, Scrum).
+- 🎯 Je cherche un **stage PFE** en développement web, mobile ou full-stack.
 
-### 🛠️ Technologies & Tools
+### 🛠️ Compétences
 
-**Frontend**
-- HTML, CSS, JavaScript, TypeScript
-- React, Tailwind CSS
+| Domaine | Technologies |
+| --- | --- |
+| Mobile & desktop | Flutter, Dart, Electron |
+| Web front-end | React, Angular, TypeScript, JavaScript, HTML, CSS, Tailwind CSS, GSAP |
+| Backend & bases de données | Node.js, Express, PHP, API REST, Firebase, MySQL, PostgreSQL, Cloudinary |
+| Outils | Git, GitHub, VS Code, Android Studio, Scrum, design graphique |
 
-**Backend**
-- Node.js, Express.js
-- PHP, REST APIs
+### 🚀 Projets
 
-**Mobile Development**
-- Flutter, Dart
-- Firebase
+| Projet | Description | Stack |
+| --- | --- | --- |
+| [Intranet Cyberparc](https://github.com/ayaesghuir/Intranet_Cyberparc) | Site intranet du Cyberparc Djerba, réalisé en stage | React, TypeScript, Node.js |
+| [Darna](https://github.com/ayaesghuir/services-immobilier) | Application de location et de vente de maisons, sur Google Play (test fermé) | Flutter (Dart) |
+| Novael Licences | API de licences signées Ed25519, mode lecture seule et réactivation | API REST, Electron |
+| Balbali Réparation | Gestion d'atelier : sync temps réel 2 PC, hors ligne, planning, rapports | Electron, JavaScript |
+| StockApp | Stock et commandes fournisseur / revendeurs, 72 tests automatisés | Flutter, Firebase, Cloudinary |
+| Sites clients | [Hlou Sfaxien](https://github.com/ayaesghuir/hlou-sfaxien) · [Pâtisserie Kallel](https://github.com/ayaesghuir/patisserie-kallel) · [Pâtisserie Mrabet](https://github.com/ayaesghuir/patisserie-mrabet) · [Pastel](https://github.com/ayaesghuir/pastel) | HTML, CSS, JS, Firebase |
 
-**Databases**
-- MySQL, PostgreSQL, SQL
+> Novael Licences, Balbali Réparation et StockApp sont des projets clients privés : démo disponible sur demande.
 
-**Tools**
-- Git, GitHub, VS Code, Android Studio
+### 🏆 Activités
 
-### 🚀 Featured Projects
-
-- **Intranet Cyber-Parc** — Web application built with React, TypeScript and Node.js.
-- **Hoody Store** — E-commerce web application.
-- **Flutter & Firebase Projects** — Mobile application development and backend integration.
-
-### 📫 Connect With Me
-
-- GitHub: [@ayaesghuir](https://github.com/ayaesghuir)
+- 2 hackathons à l'ISET sur l'IA au service des projets de tous domaines.
+- Responsable marketing — Club Electrobot · Secrétaire générale — Club UnoDev.
 
 ---
-
-<p align="center">
-  <i>Learning, building, and improving one project at a time.</i>
-</p>
+<p align="center">💼 Ouverte aux stages PFE — contactez-moi par email !</p>
